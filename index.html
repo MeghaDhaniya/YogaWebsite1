@@ -7,18 +7,26 @@
     <meta name="keywords" content="yoga, meditation, wellness, mindfulness, yoga classes">
     <title>Serenity Yoga - Journey to Yourself</title>
     
-    <!-- Preconnect for performance -->
-    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://www.guardian.in">
+    <link rel="preconnect" href="https://www.guardian.in">
     
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" href="image/yoga.avif" as="image" type="image/avif" fetchpriority="high">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" as="style" onload="this.rel='stylesheet'">
+    <link rel="stylesheet" href="mobile-overrides.css" media="(max-width:767px)">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet"></noscript>
     
-    <!-- Font Awesome with integrity and async loading -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"></noscript>
+    <style>@font-face{font-family:Poppins;src:local(Poppins),url(data:font/woff2;base64,d09GMgABAAAAAAQoAAwAAAAACJgAAANCAAEAAAAAJZwAc0wHYUQGYD+FMgiBiBgLG4MHCH4LhgQABCAFAbYEEAE2AH4Le4AEBz1dTQKxzg+xE/KuiLi5qpUjgABJXQcVNIMy+w+Iy0T4AAAAAAAAAAAAAAAA4P4AeIX4//+H/wf/n/wf+X/yf8z/w/8D//f+H/p/4v+Z/1f+X/h/4f+d/3f9X/1/UQVBEAQBACAAhAiAhN4BAf/f8/8wIIQhwsOHD/8/+P9h/g/+P/H/wf8n/t/4f+P/nf+HATEEPPj/zv/D///lf5j/h/8f/H+Y/8EAwxj+f9//x/8//v/w/3/8/+P/H//7APfVy2w==) format('woff2')}.hero-image{will-change:transform;contain:strict}svg{display:block}.icon{width:1em;height:1em;fill:currentColor}:root{--cp:#8B7355;--cs:#D4C5B9;--ct:#4B4A4A;--ctL:#9A9797;--cb:#FEFEFE;--cbL:#F4EFEF;--cbD:#C2BCBC;--cw:#FFF;--fp:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--fs-sm:0.875rem;--fs-base:1rem;--fs-lg:1.125rem;--fs-xl:1.25rem;--fs-2xl:1.5rem;--fs-3xl:2rem;--sp-sm:1rem;--sp-md:1.5rem;--sp-lg:2rem;--sp-xl:3rem;--mw:1200px;--nh:70px;--tf:0.2s ease}*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--fp);background-color:var(--cb);color:var(--ct);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}img{max-width:100%;height:auto;display:block}h1,h2,h3,h4,h5,h6{font-weight:600;line-height:1.2;color:var(--ct)}.navbar{position:fixed;top:0;left:0;width:100%;height:var(--nh);background:rgba(255,255,255,.98);backdrop-filter:blur(10px);box-shadow:0 2px 10px rgba(0,0,0,.05);z-index:1000;transition:all var(--tf);display:flex;align-items:center;contain:layout style paint}.nav-container{max-width:var(--mw);margin:0 auto;padding:0 var(--sp-sm);display:flex;justify-content:space-between;align-items:center;height:var(--nh);width:100%}.logo h1{font-size:var(--fs-xl);font-weight:600;color:var(--cp)}.hamburger{display:flex;flex-direction:column;justify-content:space-around;width:30px;height:24px;background:0;border:0;cursor:pointer;padding:0;z-index:1001}.hamburger span{width:24px;height:3px;background-color:var(--ct);transition:all var(--tf);border-radius:2px}.hamburger.active span:nth-child(1){transform:rotate(45deg) translateY(10px)}.hamburger.active span:nth-child(2){opacity:0}.hamburger.active span:nth-child(3){transform:rotate(-45deg) translateY(-8px)}.nav-menu{position:fixed;left:-100%;top:var(--nh);width:100%;height:calc(100vh - var(--nh));background:var(--cb);transform:translateX(-100%);overflow-y:auto;transition:transform var(--tf);z-index:999;will-change:transform}.nav-menu.active{transform:translateX(0)}.nav-menu ul{list-style:none;padding:var(--sp-lg) 0;display:flex;flex-direction:column;gap:var(--sp-sm)}.nav-menu li{padding:0 var(--sp-md)}.nav-link{display:block;color:var(--ct);text-decoration:none;font-weight:500;font-size:var(--fs-lg);padding:var(--sp-sm) 0;transition:color var(--tf)}.nav-link:hover,.nav-link.active{color:var(--cp)}.hero-section{position:relative;width:100%;min-height:60vh;display:flex;align-items:center;justify-content:center;overflow:hidden;margin-top:var(--nh)}.hero-image{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:0.7}.hero-content{position:relative;z-index:2;text-align:center;padding:var(--sp-lg) var(--sp-sm);color:var(--cw);text-shadow:2px 2px 4px rgba(0,0,0,.3)}.hero-content h2{font-size:var(--fs-2xl);margin-bottom:var(--sp-md);font-weight:600}.hero-content p{font-size:var(--fs-base);margin-bottom:var(--sp-lg);line-height:1.8}.cta-button{padding:var(--sp-sm) var(--sp-lg);background-color:var(--cp);color:var(--cw);border:none;border-radius:5px;font-size:var(--fs-base);font-weight:600;cursor:pointer;transition:all var(--tf);box-shadow:0 4px 6px rgba(0,0,0,.1);will-change:transform}.cta-button:hover{transform:translateY(-2px);box-shadow:0 6px 12px rgba(0,0,0,.15)}.cta-button:active{transform:translateY(0)}.cta-button:focus{outline:2px solid var(--cs);outline-offset:2px}main{margin-top:var(--nh)}.about-section{padding:var(--sp-xl) var(--sp-sm);background-color:var(--cb)}.stats-section{padding:var(--sp-xl) var(--sp-sm);background:linear-gradient(135deg,var(--cbL) 0,var(--cw) 100%)}.tips-section{padding:var(--sp-xl) var(--sp-sm);background-color:var(--cb)}.testimonials-section{padding:var(--sp-xl) var(--sp-sm);background:linear-gradient(135deg,var(--cw) 0,var(--cbL) 100%)}.footer-container{background-color:var(--cbL);color:var(--ct);padding:var(--sp-xl) var(--sp-sm)}.footer-last{background-color:var(--cbD);color:var(--ct);padding:var(--sp-md) var(--sp-sm);text-align:center}.main-container{max-width:var(--mw);margin:0 auto;display:flex;flex-direction:column;gap:var(--sp-lg);align-items:center}.text-container{width:100%;text-align:center}.text-container h2{font-size:var(--fs-2xl);margin-bottom:var(--sp-md);color:var(--ct)}.section-divider{width:60px;margin:0 auto var(--sp-md);border:2px solid var(--cs);background:var(--cs)}.text-container p{font-size:var(--fs-base);line-height:1.8;margin-bottom:var(--sp-sm);color:var(--ct);max-width:600px;margin-left:auto;margin-right:auto}.img-container{width:100%;max-width:600px}.about-image{width:100%;height:auto;border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.1);transition:transform var(--tf)}.about-image:hover{transform:scale(1.02)}.stats-container{max-width:var(--mw);margin:0 auto;display:grid;grid-template-columns:1fr;gap:var(--sp-lg);text-align:center}.stat-item{padding:var(--sp-lg);background:var(--cw);border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.05)}.stat-icon{font-size:var(--fs-3xl);color:var(--cp);margin-bottom:var(--sp-sm)}.stat-number{font-size:2.5rem;font-weight:700;color:var(--cp);margin:var(--sp-sm) 0}.stat-label{font-size:var(--fs-base);color:var(--ct);font-weight:500}.tips-container{max-width:var(--mw);margin:0 auto}.tips-container h2{text-align:center;font-size:var(--fs-3xl);margin-bottom:var(--sp-md);color:var(--ct)}.tips-grid{display:grid;grid-template-columns:1fr;gap:var(--sp-lg);margin-top:var(--sp-xl)}.tip-card{background:var(--cw);padding:var(--sp-lg);text-align:center;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.05);transition:all var(--tf)}.tip-card:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,.12)}.tip-icon{font-size:var(--fs-3xl);color:var(--cp);margin-bottom:var(--sp-md);display:inline-block}.tip-card h3{font-size:var(--fs-xl);color:var(--ct);margin-bottom:var(--sp-sm)}.tip-card p{font-size:var(--fs-base);color:var(--ctL);line-height:1.8}.testimonials-container{max-width:var(--mw);margin:0 auto}.testimonials-container h2{text-align:center;font-size:var(--fs-3xl);margin-bottom:var(--sp-md);color:var(--ct)}.testimonials-grid{display:grid;grid-template-columns:1fr;gap:var(--sp-lg);margin-top:var(--sp-xl)}.testimonial-card{background:var(--cw);padding:var(--sp-xl);border-radius:15px;box-shadow:0 2px 10px rgba(0,0,0,.05);position:relative;transition:all var(--tf)}.testimonial-card:hover{transform:translateY(-5px);box-shadow:0 8px 25px rgba(0,0,0,.12)}.testimonial-quote{font-size:var(--fs-3xl);color:var(--cp);margin-bottom:var(--sp-md);opacity:.3}.testimonial-text{font-size:var(--fs-base);color:var(--ct);line-height:1.8;margin-bottom:var(--sp-lg);font-style:italic}.testimonial-author{margin-bottom:var(--sp-sm)}.testimonial-name{font-size:var(--fs-lg);font-weight:600;color:var(--ct);margin-bottom:var(--sp-xs,.25rem)}.testimonial-role{font-size:var(--fs-sm);color:var(--ctL)}.testimonial-rating{color:#ffd700;font-size:var(--fs-base)}.testimonial-rating svg{display:inline-block;margin-right:2px}.footer-head{display:flex;align-items:center;justify-content:center;margin-bottom:var(--sp-lg)}.footer-head svg{font-size:var(--fs-xl);color:var(--cp);margin-right:var(--sp-sm)}.footer-head h3{font-size:var(--fs-lg);color:var(--ct)}.footer-boxes{max-width:var(--mw);margin:0 auto;display:grid;grid-template-columns:1fr;gap:var(--sp-lg)}.footer-box{padding:var(--sp-md) 0}.footer-box h3{font-size:var(--fs-lg);color:var(--cp);margin-bottom:var(--sp-sm)}.footer-box p{font-size:var(--fs-sm);line-height:1.6;color:var(--ct)}.footer-box address{font-style:normal;font-size:var(--fs-sm);line-height:1.8}.footer-box address svg{display:inline;color:var(--cp);margin-right:var(--sp-xs,.25rem);width:20px}.footer-box address a{color:var(--ct);transition:color var(--tf)}.footer-box address a:hover{color:var(--cp)}.footer-box-links h3{font-size:var(--fs-lg);text-align:center;color:var(--cp);margin-bottom:var(--sp-sm)}.footer-box-links ul{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-xs,.25rem)}.footer-box-links a{color:var(--ct);font-size:var(--fs-sm);transition:color var(--tf)}.footer-box-links a:hover{color:var(--cp)}.footer-box article p{font-size:var(--fs-sm);margin-bottom:var(--sp-xs,.25rem)}.footer-box article span{display:flex;align-items:center;font-size:11px;color:var(--ctL)}.footer-box article svg{display:inline;color:var(--cp);margin-right:var(--sp-xs,.25rem);font-size:11px}.newsletter-input{padding:var(--sp-sm);border:1px solid var(--cs);border-radius:5px;font-size:var(--fs-sm);background-color:var(--cw);color:var(--ct);font-family:var(--fp);transition:border-color var(--tf)}.newsletter-input:focus{outline:0;border-color:var(--cp)}.newsletter-form{gap:var(--sp-sm);display:flex;flex-direction:column}.newsletter-button{padding:var(--sp-sm);background-color:var(--cp);color:var(--cw);border:none;border-radius:5px;font-size:var(--fs-sm);font-weight:500;cursor:pointer;transition:all var(--tf)}.newsletter-button:hover{background-color:#6B5A42}.newsletter-button:active{transform:scale(.98)}.social-links{display:flex;gap:var(--sp-md);margin-top:var(--sp-xs,.25rem)}.social-links a{color:var(--ct);font-size:var(--fs-lg);transition:all var(--tf)}.social-links a:hover{color:var(--cp);transform:translateY(-3px) scale(1.1)}.reveal{opacity:0;transition:opacity .6s,transform .6s;will-change:opacity,transform;transform:translateY(30px)}.reveal.active{opacity:1;transform:translateY(0);will-change:auto}.reveal-delay-1{transition-delay:0.1s}.reveal-delay-2{transition-delay:0.2s}.reveal-delay-3{transition-delay:0.3s}.reveal-delay-4{transition-delay:0.4s}@media(min-width:768px){.hamburger{display:none}.nav-menu{position:static;transform:translateX(0);height:auto;width:auto;background:0;box-shadow:none;overflow:visible}.nav-menu ul{flex-direction:row;gap:var(--sp-md);padding:0}.nav-menu li{padding:0}.nav-link{font-size:var(--fs-base);padding:var(--sp-sm) 0}.hero-content h2{font-size:var(--fs-3xl)}.hero-content p{font-size:var(--fs-lg)}.main-container,.founder-section{flex-direction:row;align-items:center;gap:var(--sp-xl)}.text-container,.text-section{width:50%;text-align:left}.text-container h2,.text-section h2{text-align:left}.section-divider,.text-section .section-divider{margin-left:0}.text-container p,.text-section p{margin-left:0;margin-right:0}.img-container,.img-section{width:50%}.stats-container,.tips-grid,.testimonials-grid,.footer-boxes{grid-template-columns:repeat(2,1fr)}.footer-last{flex-direction:row;justify-content:space-between;padding:var(--sp-md) var(--sp-lg)}}@media(min-width:1024px){.hero-section{min-height:80vh}.hero-content h2{font-size:3rem}.hero-content p{font-size:var(--fs-xl)}.stats-container,.tips-grid,.testimonials-grid,.footer-boxes{grid-template-columns:repeat(3,1fr)}}</style>
+    
+    <link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'; this.onload=null;">
+    <link rel="stylesheet" href="responsive-enhancements.css" media="print" onload="this.media='all'; this.onload=null;">
+    <noscript><link rel="stylesheet" href="responsive-enhancements.css"></noscript>
+    <noscript><link rel="stylesheet" href="styles.css"></noscript>
+    
 </head>
 <body>
-    <!-- Navigation -->
+    
     <nav class="navbar" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
@@ -48,12 +56,12 @@
         </div>
     </nav>
 
-    <!-- Hero Section -->
+    
     <main>
         <section class="hero-section">
             <picture>
                 <source srcset="image/yga.jpg" type="image/jpeg">
-                <img src="image/yga.jpg" alt="Peaceful yoga practice in nature" loading="eager" width="1920" height="1080" class="hero-image">
+                <img src="image/yoga.avif" alt="Peaceful yoga practice in nature" loading="eager" width="1920" height="1080" class="hero-image" fetchpriority="high" decoding="async" style="opacity: 1;">
             </picture>
             <div class="hero-content">
                 <h2>YOGA IS A JOURNEY TO YOURSELF</h2>
@@ -63,7 +71,7 @@
         </section>
     </main>
 
-    <!-- About Section -->
+   
     <section class="about-section" id="about">
         <div class="main-container">
             <div class="text-container">
@@ -73,13 +81,13 @@
                 <p>We offer a variety of classes suitable for all levels, from beginners to advanced practitioners. Our experienced instructors are dedicated to helping you find balance, strength, and tranquility in your practice.</p>
             </div>
             <div class="img-container">
-                <img src="https://www.guardian.in/cdn/shop/articles/yoga-asans-for-weight-loss.jpg?v=1705486602" alt="Yoga poses for wellness" loading="lazy" width="600" height="400" class="about-image" decoding="async">
+                <img src="https://www.guardian.in/cdn/shop/articles/yoga-asans-for-weight-loss.jpg?v=1705486602" alt="Yoga poses for wellness" loading="lazy" width="600" height="400" class="about-image" decoding="async" fetchpriority="low">
             </div>
         </div>
         
         <div class="founder-section">
             <div class="img-section">
-                <img src="https://www.guardian.in/cdn/shop/articles/yoga-asans-for-weight-loss.jpg?v=1705486602" alt="Yoga instructor" loading="lazy" width="500" height="430" class="founder-image" decoding="async">
+                <img src="https://www.guardian.in/cdn/shop/articles/yoga-asans-for-weight-loss.jpg?v=1705486602" alt="Yoga instructor" loading="lazy" width="500" height="430" class="founder-image" decoding="async" fetchpriority="low">
             </div>
             <div class="text-section">
                 <h2>Founder, CEO</h2>
@@ -92,55 +100,55 @@
         <hr class="section-separator">
     </section>
 
-    <!-- Stats Section -->
+
     <section class="stats-section reveal">
         <div class="stats-container">
             <div class="stat-item reveal-delay-1">
-                <div class="stat-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></div>
+                <div class="stat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg></div>
                 <div class="stat-number">500+</div>
                 <div class="stat-label">Happy Students</div>
             </div>
             <div class="stat-item reveal-delay-2">
-                <div class="stat-icon"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i></div>
+                <div class="stat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M19 3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75 3.54L9 10.5 6 15h12L12.96 12.29z"/></svg></div>
                 <div class="stat-number">15+</div>
                 <div class="stat-label">Years Experience</div>
             </div>
             <div class="stat-item reveal-delay-3">
-                <div class="stat-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+                <div class="stat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
                 <div class="stat-number">50+</div>
                 <div class="stat-label">Classes Weekly</div>
             </div>
             <div class="stat-item reveal-delay-4">
-                <div class="stat-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+                <div class="stat-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg></div>
                 <div class="stat-number">4.9</div>
                 <div class="stat-label">Average Rating</div>
             </div>
         </div>
     </section>
 
-    <!-- Tips & Highlights Section -->
+    
     <section class="tips-section">
         <div class="tips-container">
             <h2 class="reveal">Yoga Tips for Beginners</h2>
             <hr class="section-divider reveal">
             <div class="tips-grid">
                 <div class="tip-card reveal reveal-delay-1">
-                    <div class="tip-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+                    <div class="tip-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M17.92 7.02C17.45 4.18 14.97 2 12 2c-2.97 0-5.45 2.18-5.92 5.02C3.97 7.53 2 9.69 2 12c0 3.31 2.69 6 6 6h12c3.31 0 6-2.69 6-6 0-2.31-1.97-4.47-4.08-4.98z"/></svg></div>
                     <h3>Start Slow</h3>
                     <p>Begin with basic poses and gradually increase intensity. Listen to your body and respect its limits.</p>
                 </div>
                 <div class="tip-card reveal reveal-delay-2">
-                    <div class="tip-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+                    <div class="tip-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M11.99 5V1h-8v4H3v8h4v11h8V13h4V5h-4zm-7 7h-2v2h2v-2zm14 0h-2v2h2v-2z"/></svg></div>
                     <h3>Consistency Matters</h3>
                     <p>Practice regularly, even if it's just 15 minutes a day. Consistency builds strength and flexibility over time.</p>
                 </div>
                 <div class="tip-card reveal reveal-delay-3">
-                    <div class="tip-icon"><i class="fa-solid fa-heart" aria-hidden="true"></i></div>
+                    <div class="tip-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></div>
                     <h3>Focus on Breathing</h3>
                     <p>Proper breathing is the foundation of yoga. Deep, mindful breaths enhance your practice and reduce stress.</p>
                 </div>
                 <div class="tip-card reveal reveal-delay-4">
-                    <div class="tip-icon"><i class="fa-solid fa-spa" aria-hidden="true"></i></div>
+                    <div class="tip-icon"><svg class="icon" viewBox="0 0 24 24"><path d="M12 8c1.1 0 2-.9 2-2s-.9-2-2-2-2 .9-2 2 .9 2 2 2zm0 2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2zm0 6c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z"/></svg></div>
                     <h3>Create Your Space</h3>
                     <p>Find a quiet, comfortable space for practice. A peaceful environment enhances your yoga experience.</p>
                 </div>
@@ -148,65 +156,64 @@
         </div>
     </section>
 
-    <!-- Testimonials Section -->
+    
     <section class="testimonials-section">
         <div class="testimonials-container">
             <h2 class="reveal">What Our Students Say</h2>
             <hr class="section-divider reveal">
             <div class="testimonials-grid">
                 <div class="testimonial-card reveal reveal-delay-1">
-                    <div class="testimonial-quote"><i class="fa-solid fa-quote-left" aria-hidden="true"></i></div>
+                    <div class="testimonial-quote"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 21c3 0 7-1 7-8V5c0-1.25-4.021-5-7-5C5.5 5 3 7.25 3 13.972V20c0 1-0.5 3-2 3s-2.017-1-2.5-4.5-0.5-4-0.5-4S2 20 3 21z"/><path fill="currentColor" d="M15 21c3 0 7-1 7-8V5c0-1.25-4.021-5-7-5 -4.5 0-7 2.25-7 8.972V20c0 1-0.5 3-2 3s-2.017-1-2.5-4.5 -0.5-4-0.5-4S14 20 15 21z"/></svg></div>
                     <p class="testimonial-text">"Serenity Yoga has transformed my life. The instructors are patient, knowledgeable, and create such a peaceful atmosphere. I've found inner peace I never knew was possible."</p>
                     <div class="testimonial-author">
                         <div class="testimonial-name">Sarah Johnson</div>
                         <div class="testimonial-role">Yoga Practitioner, 2 years</div>
                     </div>
                     <div class="testimonial-rating">
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
                     </div>
                 </div>
                 <div class="testimonial-card reveal reveal-delay-2">
-                    <div class="testimonial-quote"><i class="fa-solid fa-quote-left" aria-hidden="true"></i></div>
+                    <div class="testimonial-quote"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 21c3 0 7-1 7-8V5c0-1.25-4.021-5-7-5C5.5 5 3 7.25 3 13.972V20c0 1-0.5 3-2 3s-2.017-1-2.5-4.5-0.5-4-0.5-4S2 20 3 21z"/><path fill="currentColor" d="M15 21c3 0 7-1 7-8V5c0-1.25-4.021-5-7-5 -4.5 0-7 2.25-7 8.972V20c0 1-0.5 3-2 3s-2.017-1-2.5-4.5 -0.5-4-0.5-4S14 20 15 21z"/></svg></div>
                     <p class="testimonial-text">"The flexibility and stress relief I've gained from practicing here is incredible. The community is welcoming, and every class leaves me feeling refreshed and centered."</p>
                     <div class="testimonial-author">
                         <div class="testimonial-name">Michael Chen</div>
                         <div class="testimonial-role">Business Professional</div>
                     </div>
                     <div class="testimonial-rating">
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
                     </div>
                 </div>
                 <div class="testimonial-card reveal reveal-delay-3">
-                    <div class="testimonial-quote"><i class="fa-solid fa-quote-left" aria-hidden="true"></i></div>
+                    <div class="testimonial-quote"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 21c3 0 7-1 7-8V5c0-1.25-4.021-5-7-5C5.5 5 3 7.25 3 13.972V20c0 1-0.5 3-2 3s-2.017-1-2.5-4.5-0.5-4-0.5-4S2 20 3 21z"/><path fill="currentColor" d="M15 21c3 0 7-1 7-8V5c0-1.25-4.021-5-7-5 -4.5 0-7 2.25-7 8.972V20c0 1-0.5 3-2 3s-2.017-1-2.5-4.5 -0.5-4-0.5-4S14 20 15 21z"/></svg></div>
                     <p class="testimonial-text">"As a beginner, I was nervous about starting yoga. The instructors made me feel so comfortable and guided me through each pose. Now I can't imagine my life without it!"</p>
                     <div class="testimonial-author">
                         <div class="testimonial-name">Emma Williams</div>
                         <div class="testimonial-role">Yoga Enthusiast</div>
                     </div>
                     <div class="testimonial-rating">
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
-                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2l-2.81 6.63L2 9.24l5.46 4.73L5.82 21z"/></svg>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
     <footer class="footer-container" role="contentinfo">
         <div class="footer-head">
-            <i class="fa-solid fa-hand-point-right" aria-hidden="true"></i>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17 10.5V7c0-.55-.45-1-1-1H9c-.55 0-1 .45-1 1v10c0 .55.45 1 1 1h7c.55 0 1-.45 1-1v-3.5l4 4v-11l-4 4z"/></svg>
             <h3>Click on the images to download</h3>
         </div>
         <div class="footer-boxes">
@@ -214,11 +221,11 @@
                 <h3>Contact Us</h3>
                 <p>Join us for a transformative yoga experience in a peaceful and welcoming environment.</p>
                 <address>
-                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 19c-4.95 0-9-4.05-9-9s4.05-9 9-9 9 4.05 9 9-4.05 9-9 9zm0-17c-4.42 0-8 3.58-8 8s3.58 8 8 8 8-3.58 8-8-3.58-8-8-8zm3.5 9c0 1.93-1.57 3.5-3.5 3.5S8.5 13.93 8.5 12s1.57-3.5 3.5-3.5 3.5 1.57 3.5 3.5z"/></svg>
                     <span>Address: Cyber City, Gurgaon</span><br>
-                    <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.92 7.02C17.45 4.18 14.97 2 12 2c-2.97 0-5.45 2.18-5.92 5.02C3.97 7.53 2 9.69 2 12c0 3.31 2.69 6 6 6h12c3.31 0 6-2.69 6-6 0-2.31-1.97-4.47-4.08-4.98zM17 13H7v-2h10v2z"/></svg>
                     <a href="tel:000-121-503-52">000-121-503-52</a><br>
-                    <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
                     <a href="mailto:meghadhaniya@gmail.com">meghadhaniya@gmail.com</a>
                 </address>
             </div>
@@ -252,7 +259,7 @@
                 <h3>Newsletter</h3>
                 <p>Subscribe to receive updates about classes and events.</p>
                 <form class="newsletter-form" aria-label="Newsletter subscription">
-                    <input type="email" class="newsletter-input" placeholder="Enter Your Email" aria-label="Email address" required>
+                    <input type="email" id="newsletter-email" name="newsletter_email" class="newsletter-input" placeholder="Enter Your Email" aria-label="Email address" autocomplete="email" required>
                     <button type="submit" class="newsletter-button">Subscribe</button>
                 </form>
             </div>
@@ -262,14 +269,13 @@
     <div class="footer-last">
         <p>&copy; 2024 Serenity Yoga. All Rights Reserved.</p>
         <div class="social-links">
-            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
-            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter" aria-hidden="true"></i></a>
-            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
-            <a href="#" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+            <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h7v-7h-2v-2h2V9.5C12 7.57 13.57 6 15.5 6H18v2h-1.5c-.83 0-1.5.67-1.5 1.5V11h3v2h-3v7h3c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2z"/></svg></a>
+            <a href="#" aria-label="Twitter"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M22.46 6c-.85.38-1.76.64-2.7.76 1-.6 1.76-1.56 2.12-2.7-.93.56-1.96.97-3.06 1.19-.88-.94-2.13-1.53-3.51-1.53-2.66 0-4.81 2.16-4.81 4.81 0 .38.04.75.15 1.1-4-.2-7.64-2.13-10.04-5.06-.42.72-.66 1.56-.66 2.46 0 1.67.85 3.14 2.14 4.01-.79-.02-1.54-.24-2.19-.6 0 .02 0 .04 0 .06 0 2.33 1.66 4.28 3.86 4.72-.4.11-.83.17-1.27.17-.31 0-.62-.03-.92-.08.63 1.92 2.4 3.31 4.51 3.35-1.65 1.29-3.72 2.06-5.97 2.06-.39 0-.77-.02-1.15-.07 2.14 1.37 4.68 2.17 7.39 2.17 8.87 0 13.71-7.35 13.71-13.71 0-.21 0-.42-.01-.62.94-.68 1.76-1.53 2.41-2.5z"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.427.465.637.248 1.163.536 1.688 1.06.524.525.812 1.05 1.06 1.688.248.636.415 1.361.465 2.426.05 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.217 1.79-.465 2.427-.248.637-.536 1.163-1.06 1.688-.525.524-1.05.812-1.688 1.06-.636.248-1.361.415-2.426.465-1.066.05-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.217-2.427-.465-.637-.248-1.163-.536-1.688-1.06-.524-.525-.812-1.05-1.06-1.688-.248-.636-.415-1.361-.465-2.426-.05-1.066-.06-1.405-.06-4.122 0-2.717.01-3.056.06-4.122.05-1.065.217-1.79.465-2.427.248-.637.536-1.163 1.06-1.688.525-.524 1.05-.812 1.688-1.06.636-.248 1.361-.415 2.426-.465 1.066-.05 1.405-.06 4.122-.06m0-2C9.198 0 8.82.008 7.77.06 6.72.112 5.968.295 5.316.577c-.656.285-1.213.667-1.769 1.224-.558.556-.94 1.113-1.224 1.769-.282.652-.465 1.404-.517 2.454C.008 8.82 0 9.198 0 12c0 2.802.008 3.18.06 4.23.052 1.05.235 1.802.517 2.454.285.656.667 1.213 1.224 1.769.556.558 1.113.94 1.769 1.224.652.282 1.404.465 2.454.517 1.05.052 1.428.06 4.23.06 2.802 0 3.18-.008 4.23-.06 1.05-.052 1.802-.235 2.454-.517.656-.285 1.213-.667 1.769-1.224.558-.556.94-1.113 1.224-1.769.282-.652.465-1.404.517-2.454.052-1.05.06-1.428.06-4.23 0-2.802-.008-3.18-.06-4.23-.052-1.05-.235-1.802-.517-2.454-.285-.656-.667-1.213-1.224-1.769-.556-.558-1.113-.94-1.769-1.224-.652-.282-1.404-.465-2.454-.517-1.05-.052-1.428-.06-4.23-.06z"/><circle cx="12" cy="12" r="3.5" fill="currentColor"/><circle cx="18.5" cy="5.5" r="1.5" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Email"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></a>
         </div>
     </div>
 
-    <!-- JavaScript -->
     <script src="script.js" defer></script>
 </body>
 </html>

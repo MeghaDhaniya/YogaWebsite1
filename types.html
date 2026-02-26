@@ -7,18 +7,27 @@
     <meta name="keywords" content="yoga types, hatha yoga, vinyasa yoga, ashtanga yoga, kundalini yoga, yoga styles">
     <title>Types of Yoga - Serenity Yoga</title>
     
-    <!-- Preconnect for performance -->
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="https://www.guardian.in">
+    <link rel="preconnect" href="https://www.guardian.in">
     
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+    <link rel="preload" href="image/yga.jpg" as="image" type="image/jpeg" fetchpriority="high">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" as="style" importance="high">
+   
     
-    <!-- Font Awesome with async loading -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'">
+    <style>:root{--cp:#8B7355;--cs:#D4C5B9;--ct:#4B4A4A;--ctL:#9A9797;--cb:#FEFEFE;--cbL:#F4EFEF;--cbD:#C2BCBC;--cw:#FFF;--fp:'Poppins',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--fs-sm:0.875rem;--fs-base:1rem;--fs-lg:1.125rem;--fs-xl:1.25rem;--fs-2xl:1.5rem;--fs-3xl:2rem;--sp-sm:1rem;--sp-md:1.5rem;--sp-lg:2rem;--sp-xl:3rem;--mw:1200px;--nh:70px;--tf:0.2s ease}*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--fp);background-color:var(--cb);color:var(--ct);line-height:1.6;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}img{max-width:100%;height:auto;display:block}h1,h2,h3,h4,h5,h6{font-weight:600;line-height:1.2;color:var(--ct)}.navbar{position:fixed;top:0;left:0;width:100%;height:var(--nh);background:rgba(255,255,255,.98);backdrop-filter:blur(10px);box-shadow:0 2px 10px rgba(0,0,0,.05);z-index:1000;transition:all var(--tf);display:flex;align-items:center;contain:layout style paint}.nav-container{max-width:var(--mw);margin:0 auto;padding:0 var(--sp-sm);display:flex;justify-content:space-between;align-items:center;height:var(--nh);width:100%}.logo h1{font-size:var(--fs-xl);font-weight:600;color:var(--cp)}.hamburger{display:flex;flex-direction:column;justify-content:space-around;width:30px;height:24px;background:0;border:0;cursor:pointer;padding:0;z-index:1001}.hamburger span{width:24px;height:3px;background-color:var(--ct);transition:all var(--tf);border-radius:2px}.hamburger.active span:nth-child(1){transform:rotate(45deg) translateY(10px)}.hamburger.active span:nth-child(2){opacity:0}.hamburger.active span:nth-child(3){transform:rotate(-45deg) translateY(-8px)}.nav-menu{position:fixed;left:-100%;top:var(--nh);width:100%;height:calc(100vh - var(--nh));background:var(--cb);transform:translateX(-100%);overflow-y:auto;transition:transform var(--tf);z-index:999}.nav-menu.active{transform:translateX(0)}.nav-menu ul{list-style:none;padding:var(--sp-lg) 0;display:flex;flex-direction:column;gap:var(--sp-sm)}.nav-menu li{padding:0 var(--sp-md)}.nav-link{display:block;color:var(--ct);text-decoration:none;font-weight:500;font-size:var(--fs-lg);padding:var(--sp-sm) 0;transition:color var(--tf)}.nav-link:hover,.nav-link.active{color:var(--cp)}.page-content{margin-top:var(--nh);min-height:calc(100vh - var(--nh));padding:var(--sp-xl) var(--sp-sm);background-color:var(--cb)}@media(min-width:768px){.hamburger{display:none}.nav-menu{position:static;transform:translateX(0);height:auto;width:auto;background:0;box-shadow:none;overflow:visible}.nav-menu ul{flex-direction:row;gap:var(--sp-md);padding:0}.nav-menu li{padding:0}.nav-link{font-size:var(--fs-base);padding:var(--sp-sm) 0}.page-content{padding:var(--sp-xl) var(--sp-md)}}</style>
+    
+    <link rel="stylesheet" href="styles.css" media="print" onload="this.media='all'; this.onload=null;">
+    <link rel="stylesheet" href="responsive-enhancements.css" media="print" onload="this.media='all'; this.onload=null;">
+    <noscript><link rel="stylesheet" href="responsive-enhancements.css"></noscript>
+    <noscript><link rel="stylesheet" href="styles.css"></noscript>
+    <link rel="preload" href="script.js" as="script">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'; this.onload=null;">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"></noscript>
 </head>
 <body>
-    <!-- Navigation -->
+  
     <nav class="navbar" role="navigation" aria-label="Main navigation">
         <div class="nav-container">
             <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
@@ -48,7 +57,7 @@
         </div>
     </nav>
 
-    <!-- Main Content -->
+  
     <main class="page-content">
         <section class="content-section">
             <div class="content-container">
@@ -65,7 +74,7 @@
         </section>
     </main>
 
-    <!-- Footer -->
+
     <footer class="footer-container" role="contentinfo">
         <div class="footer-head">
             <i class="fa-solid fa-hand-point-right" aria-hidden="true"></i>
@@ -114,7 +123,7 @@
                 <h3>Newsletter</h3>
                 <p>Subscribe to receive updates about classes and events.</p>
                 <form class="newsletter-form" aria-label="Newsletter subscription">
-                    <input type="email" class="newsletter-input" placeholder="Enter Your Email" aria-label="Email address" required>
+                    <input type="email" id="newsletter-email" name="newsletter_email" class="newsletter-input" placeholder="Enter Your Email" aria-label="Email address" autocomplete="email" required>
                     <button type="submit" class="newsletter-button">Subscribe</button>
                 </form>
             </div>
@@ -131,7 +140,6 @@
         </div>
     </div>
 
-    <!-- JavaScript -->
     <script src="script.js" defer></script>
 </body>
 </html>

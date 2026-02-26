@@ -1,0 +1,7 @@
+/* Mobile overrides: disable non-essential animations/transitions to reduce main-thread work.
+   This does not change layout or visible appearance on mobile; it simply prevents
+   animations/transitions that are not required for static rendering. */
+@media (max-width:767px){
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal, .reveal-left, .reveal-right { transition: none !important; opacity: 1 !important; transform: none !important; }
+}
